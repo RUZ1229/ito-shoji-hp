@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T15:15:21",
+  "generated": "2026-12-01T17:15:39",
   "map_variant": "社内",
   "map_variant_label": "正本（8765）",
   "master_source": "AI化/コース別配車/現場マスタ.json",
@@ -195,7 +195,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 31942,
+      "weight_kg": 32259,
       "weight_months": [
         {
           "month": "2026-11",
@@ -249,7 +249,7 @@
       "visit_count": 26,
       "first_visit": "2026-06-11",
       "last_visit": "2026-12-01",
-      "weight_kg": 138,
+      "weight_kg": 140,
       "weight_months": [
         {
           "month": "2026-11",
@@ -292,7 +292,7 @@
       "visit_count": 26,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 1776,
+      "weight_kg": 1791,
       "weight_months": [
         {
           "month": "2026-11",
@@ -464,7 +464,7 @@
       "visit_count": 73,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 6115,
+      "weight_kg": 6125,
       "weight_months": [
         {
           "month": "2026-11",
@@ -638,7 +638,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 8755,
+      "weight_kg": 8925,
       "weight_months": [
         {
           "month": "2026-11",
@@ -688,7 +688,7 @@
       "visit_count": 107,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 14438,
+      "weight_kg": 15303,
       "weight_months": [
         {
           "month": "2026-11",
@@ -736,7 +736,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 17575,
+      "weight_kg": 17604,
       "weight_months": [
         {
           "month": "2026-11",
@@ -781,7 +781,7 @@
       "visit_count": 76,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 4430,
+      "weight_kg": 4439,
       "weight_months": [
         {
           "month": "2026-11",
@@ -827,7 +827,7 @@
       "visit_count": 33,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 1447,
+      "weight_kg": 1810,
       "weight_months": [
         {
           "month": "2026-11",
@@ -874,7 +874,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 38945,
+      "weight_kg": 39257,
       "weight_months": [
         {
           "month": "2026-11",
@@ -920,7 +920,7 @@
       "visit_count": 96,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 8228,
+      "weight_kg": 8269,
       "weight_months": [
         {
           "month": "2026-11",
@@ -965,7 +965,7 @@
       "visit_count": 109,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 11020,
+      "weight_kg": 11242,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1063,7 +1063,7 @@
       "visit_count": 95,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 3786,
+      "weight_kg": 3841,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1194,7 +1194,7 @@
       "visit_count": 16,
       "first_visit": "2026-06-11",
       "last_visit": "2026-12-01",
-      "weight_kg": 327,
+      "weight_kg": 359,
       "weight_months": [
         {
           "month": "2026-10",
@@ -1361,7 +1361,7 @@
       "visit_count": 69,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 3201,
+      "weight_kg": 3316,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1446,7 +1446,7 @@
       "visit_count": 51,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 1986,
+      "weight_kg": 2286,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1490,7 +1490,7 @@
       "visit_count": 94,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 7312,
+      "weight_kg": 7454,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1536,7 +1536,7 @@
       "visit_count": 100,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 5497,
+      "weight_kg": 5620,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1580,7 +1580,7 @@
       "visit_count": 87,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 33897,
+      "weight_kg": 34108,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1624,7 +1624,7 @@
       "visit_count": 103,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 18414,
+      "weight_kg": 18488,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1669,7 +1669,7 @@
       "visit_count": 92,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 10216,
+      "weight_kg": 10731,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1716,7 +1716,7 @@
       "visit_count": 79,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 4756,
+      "weight_kg": 4870,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1764,7 +1764,7 @@
       "visit_count": 40,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 639,
+      "weight_kg": 734,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1809,7 +1809,7 @@
       "visit_count": 78,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 4476,
+      "weight_kg": 4585,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1900,7 +1900,7 @@
       "visit_count": 50,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 1984,
+      "weight_kg": 1985,
       "weight_months": [
         {
           "month": "2026-11",
@@ -1942,7 +1942,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 14714,
+      "weight_kg": 15069,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2048,7 +2048,7 @@
       "visit_count": 93,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 8390,
+      "weight_kg": 9490,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2260,7 +2260,7 @@
       "visit_count": 71,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 10919,
+      "weight_kg": 10934,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2306,7 +2306,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 9944,
+      "weight_kg": 9965,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2363,7 +2363,7 @@
       "visit_count": 87,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 8107,
+      "weight_kg": 8453,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2412,7 +2412,7 @@
       "visit_count": 76,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 9086,
+      "weight_kg": 9326,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2456,7 +2456,7 @@
       "visit_count": 33,
       "first_visit": "2026-06-08",
       "last_visit": "2026-12-01",
-      "weight_kg": 645,
+      "weight_kg": 746,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2500,7 +2500,7 @@
       "visit_count": 97,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 6220,
+      "weight_kg": 6360,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2545,7 +2545,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 39171,
+      "weight_kg": 40431,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2599,7 +2599,7 @@
       "visit_count": 61,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 2753,
+      "weight_kg": 3016,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2732,7 +2732,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 58039,
+      "weight_kg": 59307,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2825,7 +2825,7 @@
       "visit_count": 84,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 5348,
+      "weight_kg": 5458,
       "weight_months": [
         {
           "month": "2026-11",
@@ -2964,7 +2964,7 @@
       "visit_count": 89,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 6868,
+      "weight_kg": 7135,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3013,7 +3013,7 @@
       "visit_count": 62,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 3207,
+      "weight_kg": 3279,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3054,7 +3054,7 @@
       "visit_count": 102,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 4749,
+      "weight_kg": 4758,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3195,7 +3195,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 27174,
+      "weight_kg": 27342,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3251,7 +3251,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 22055,
+      "weight_kg": 22486,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3301,7 +3301,7 @@
       "visit_count": 49,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 2771,
+      "weight_kg": 2772,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3349,7 +3349,7 @@
       "visit_count": 102,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 12869,
+      "weight_kg": 13447,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3443,7 +3443,7 @@
       "visit_count": 104,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 7921,
+      "weight_kg": 8132,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3579,7 +3579,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 80754,
+      "weight_kg": 81963,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3628,7 +3628,7 @@
       "visit_count": 103,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 11257,
+      "weight_kg": 11264,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3725,7 +3725,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 23194,
+      "weight_kg": 23298,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3780,7 +3780,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 13898,
+      "weight_kg": 14645,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3825,7 +3825,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 20137,
+      "weight_kg": 21359,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3886,7 +3886,7 @@
       "visit_count": 108,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 12779,
+      "weight_kg": 12794,
       "weight_months": [
         {
           "month": "2026-11",
@@ -3932,7 +3932,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 16016,
+      "weight_kg": 16287,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4021,7 +4021,7 @@
       "visit_count": 51,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 3792,
+      "weight_kg": 3864,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4108,7 +4108,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 33196,
+      "weight_kg": 33803,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4239,7 +4239,7 @@
       "visit_count": 102,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 6220,
+      "weight_kg": 6272,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4333,7 +4333,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 22909,
+      "weight_kg": 23129,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4393,7 +4393,7 @@
       "visit_count": 87,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 2833,
+      "weight_kg": 2898,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4482,7 +4482,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 21247,
+      "weight_kg": 22100,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4551,7 +4551,7 @@
       "visit_count": 38,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-01",
-      "weight_kg": 3539,
+      "weight_kg": 3638,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4595,7 +4595,7 @@
       "visit_count": 70,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-01",
-      "weight_kg": 6898,
+      "weight_kg": 7083,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4643,7 +4643,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 62056,
+      "weight_kg": 62805,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4695,7 +4695,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 91797,
+      "weight_kg": 92757,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4778,7 +4778,7 @@
       "visit_count": 96,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 24166,
+      "weight_kg": 24621,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4831,7 +4831,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 69116,
+      "weight_kg": 69823,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4883,7 +4883,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 20411,
+      "weight_kg": 20965,
       "weight_months": [
         {
           "month": "2026-11",
@@ -4937,7 +4937,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 140491,
+      "weight_kg": 142570,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5014,7 +5014,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 35860,
+      "weight_kg": 36239,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5066,7 +5066,7 @@
       "visit_count": 70,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 2018,
+      "weight_kg": 2123,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5198,7 +5198,7 @@
       "visit_count": 109,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 13788,
+      "weight_kg": 13923,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5245,7 +5245,7 @@
       "visit_count": 90,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 5507,
+      "weight_kg": 5631,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5293,7 +5293,7 @@
       "visit_count": 107,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 13047,
+      "weight_kg": 13061,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5394,7 +5394,7 @@
       "visit_count": 100,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 7629,
+      "weight_kg": 7633,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5445,7 +5445,7 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 17199,
+      "weight_kg": 17617,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5495,7 +5495,7 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 59992,
+      "weight_kg": 60888,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5610,7 +5610,7 @@
       "visit_count": 53,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 2102,
+      "weight_kg": 2214,
       "weight_months": [
         {
           "month": "2026-11",
@@ -5997,7 +5997,7 @@
       "visit_count": 22,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 1092,
+      "weight_kg": 1121,
       "weight_months": [
         {
           "month": "2026-11",
@@ -6589,7 +6589,7 @@
       "visit_count": 105,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 11418,
+      "weight_kg": 11635,
       "weight_months": [
         {
           "month": "2026-11",
@@ -6634,7 +6634,7 @@
       "visit_count": 98,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 16999,
+      "weight_kg": 17075,
       "weight_months": [
         {
           "month": "2026-11",
@@ -6895,7 +6895,7 @@
       "visit_count": 94,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 12953,
+      "weight_kg": 13104,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7026,7 +7026,7 @@
       "visit_count": 68,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 1359,
+      "weight_kg": 1360,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7070,7 +7070,7 @@
       "visit_count": 32,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-01",
-      "weight_kg": 663,
+      "weight_kg": 674,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7154,7 +7154,7 @@
       "visit_count": 94,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 8085,
+      "weight_kg": 8121,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7202,7 +7202,7 @@
       "visit_count": 45,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 1127,
+      "weight_kg": 1232,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7284,7 +7284,7 @@
       "visit_count": 19,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 548,
+      "weight_kg": 550,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7325,7 +7325,7 @@
       "visit_count": 44,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 566,
+      "weight_kg": 568,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7397,7 +7397,7 @@
       "visit_count": 27,
       "first_visit": "2026-07-08",
       "last_visit": "2026-12-01",
-      "weight_kg": 788,
+      "weight_kg": 791,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7514,7 +7514,7 @@
       "visit_count": 77,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 4432,
+      "weight_kg": 4468,
       "weight_months": [
         {
           "month": "2026-11",
@@ -7857,7 +7857,7 @@
       "visit_count": 62,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 4967,
+      "weight_kg": 5079,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8204,7 +8204,7 @@
       "visit_count": 34,
       "first_visit": "2026-06-09",
       "last_visit": "2026-12-01",
-      "weight_kg": 1231,
+      "weight_kg": 1247,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8344,7 +8344,7 @@
       "visit_count": 64,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 1380,
+      "weight_kg": 1383,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8388,7 +8388,7 @@
       "visit_count": 38,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-01",
-      "weight_kg": 1551,
+      "weight_kg": 1860,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8431,7 +8431,7 @@
       "visit_count": 63,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 7238,
+      "weight_kg": 7320,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8474,7 +8474,7 @@
       "visit_count": 62,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 7231,
+      "weight_kg": 7254,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8515,7 +8515,7 @@
       "visit_count": 27,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 189,
+      "weight_kg": 190,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8681,7 +8681,7 @@
       "visit_count": 58,
       "first_visit": "2026-06-05",
       "last_visit": "2026-12-01",
-      "weight_kg": 6662,
+      "weight_kg": 6993,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8890,7 +8890,7 @@
       "visit_count": 43,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 5441,
+      "weight_kg": 6006,
       "weight_months": [
         {
           "month": "2026-11",
@@ -8958,7 +8958,7 @@
       "visit_count": 14,
       "first_visit": "2026-06-24",
       "last_visit": "2026-12-01",
-      "weight_kg": 768,
+      "weight_kg": 996,
       "weight_months": [
         {
           "month": "2026-11",
@@ -9378,7 +9378,7 @@
       "visit_count": 9,
       "first_visit": "2026-06-09",
       "last_visit": "2026-12-01",
-      "weight_kg": 3,
+      "weight_kg": 4,
       "weight_months": [
         {
           "month": "2026-09",
@@ -9540,7 +9540,7 @@
       "visit_count": 52,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-01",
-      "weight_kg": 3907,
+      "weight_kg": 3938,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10030,7 +10030,7 @@
       "visit_count": 47,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-01",
-      "weight_kg": 1455,
+      "weight_kg": 1713,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10156,7 +10156,7 @@
       "visit_count": 28,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 992,
+      "weight_kg": 1036,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10574,7 +10574,7 @@
       "visit_count": 21,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 287,
+      "weight_kg": 288,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10636,7 +10636,7 @@
       "visit_count": 31,
       "first_visit": "2026-06-18",
       "last_visit": "2026-12-01",
-      "weight_kg": 657,
+      "weight_kg": 681,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10677,7 +10677,7 @@
       "visit_count": 10,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-01",
-      "weight_kg": 20,
+      "weight_kg": 30,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10789,7 +10789,7 @@
       "visit_count": 25,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 1396,
+      "weight_kg": 1480,
       "weight_months": [
         {
           "month": "2026-11",
@@ -10900,7 +10900,7 @@
       "visit_count": 9,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-01",
-      "weight_kg": 451,
+      "weight_kg": 480,
       "weight_months": [
         {
           "month": "2026-10",
@@ -12370,7 +12370,7 @@
       "visit_count": 9,
       "first_visit": "2026-07-15",
       "last_visit": "2026-12-01",
-      "weight_kg": 499,
+      "weight_kg": 500,
       "weight_months": [
         {
           "month": "2026-11",
@@ -13010,7 +13010,7 @@
       "visit_count": 18,
       "first_visit": "2026-09-16",
       "last_visit": "2026-12-01",
-      "weight_kg": 2821,
+      "weight_kg": 2823,
       "weight_months": [
         {
           "month": "2026-11",
@@ -13428,7 +13428,7 @@
       "visit_count": 4,
       "first_visit": "2026-09-08",
       "last_visit": "2026-12-01",
-      "weight_kg": 325,
+      "weight_kg": 611,
       "weight_months": [
         {
           "month": "2026-10",
@@ -13655,7 +13655,7 @@
       "visit_count": 5,
       "first_visit": "2026-10-21",
       "last_visit": "2026-12-01",
-      "weight_kg": 166,
+      "weight_kg": 167,
       "weight_months": [
         {
           "month": "2026-11",
@@ -14186,7 +14186,7 @@
   "visit_period_start": "2026-05-25",
   "visit_period_end": "2026-12-01",
   "weight_period_start": "2026-09-01",
-  "weight_period_end": "2026-11-30",
+  "weight_period_end": "2026-12-01",
   "course_merges": {
     "柏2T.5O": {
       "label": "柏2T+5O（4t）",
