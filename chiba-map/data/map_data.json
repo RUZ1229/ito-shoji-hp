@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T15:08:29",
+  "generated": "2026-12-03T17:08:29",
   "map_variant": "社内",
   "map_variant_label": "正本（8765）",
   "master_source": "AI化/コース別配車/現場マスタ.json",
@@ -152,8 +152,14 @@
       "visit_count": 64,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 4607,
+      "weight_kg": 5136,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 529,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 1560,
@@ -195,13 +201,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 32649,
+      "weight_kg": 33089,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 707,
+          "kg": 1147,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -261,7 +267,7 @@
           "month": "2026-12",
           "kg": 2,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -310,7 +316,7 @@
           "month": "2026-12",
           "kg": 44,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -398,13 +404,13 @@
       "visit_count": 16,
       "first_visit": "2026-07-07",
       "last_visit": "2026-12-03",
-      "weight_kg": 1332,
+      "weight_kg": 1597,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 103,
+          "kg": 368,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -443,13 +449,13 @@
       "visit_count": 24,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 2251,
+      "weight_kg": 2318,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 297,
+          "kg": 364,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -494,13 +500,13 @@
       "visit_count": 74,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 6125,
+      "weight_kg": 6323,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 10,
+          "kg": 208,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -556,7 +562,7 @@
           "month": "2026-12",
           "kg": 88,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -680,13 +686,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 9058,
+      "weight_kg": 9156,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 303,
+          "kg": 401,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -736,13 +742,13 @@
       "visit_count": 109,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 16533,
+      "weight_kg": 16542,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2095,
+          "kg": 2104,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -790,13 +796,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 17651,
+      "weight_kg": 17719,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 76,
+          "kg": 144,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -841,13 +847,13 @@
       "visit_count": 78,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 4527,
+      "weight_kg": 4573,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 97,
+          "kg": 143,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -893,13 +899,13 @@
       "visit_count": 34,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 1810,
+      "weight_kg": 1964,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 363,
+          "kg": 517,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -946,13 +952,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 39760,
+      "weight_kg": 40681,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 815,
+          "kg": 1736,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -998,13 +1004,13 @@
       "visit_count": 98,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 8892,
+      "weight_kg": 9057,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 664,
+          "kg": 829,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1049,13 +1055,13 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 11281,
+      "weight_kg": 11473,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 261,
+          "kg": 453,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1153,13 +1159,13 @@
       "visit_count": 97,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 3970,
+      "weight_kg": 4011,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 184,
+          "kg": 225,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1209,7 +1215,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1245,13 +1251,13 @@
       "visit_count": 75,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 3061,
+      "weight_kg": 3074,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 51,
+          "kg": 64,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1308,7 +1314,7 @@
           "month": "2026-12",
           "kg": 32,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-10",
@@ -1352,7 +1358,7 @@
           "month": "2026-12",
           "kg": 535,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1401,13 +1407,13 @@
       "visit_count": 90,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 2092,
+      "weight_kg": 2238,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 11,
+          "kg": 157,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1450,8 +1456,14 @@
       "visit_count": 6,
       "first_visit": "2026-07-07",
       "last_visit": "2026-12-03",
-      "weight_kg": 231,
+      "weight_kg": 251,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 20,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-10",
           "kg": 58,
@@ -1488,13 +1500,13 @@
       "visit_count": 71,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 3345,
+      "weight_kg": 3364,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 144,
+          "kg": 163,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1544,7 +1556,7 @@
           "month": "2026-12",
           "kg": 105,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1585,13 +1597,13 @@
       "visit_count": 53,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 2328,
+      "weight_kg": 2348,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 342,
+          "kg": 362,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1635,13 +1647,13 @@
       "visit_count": 96,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 7505,
+      "weight_kg": 7701,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 193,
+          "kg": 389,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1687,13 +1699,13 @@
       "visit_count": 102,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 5695,
+      "weight_kg": 5775,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 198,
+          "kg": 278,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1737,13 +1749,13 @@
       "visit_count": 89,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 34206,
+      "weight_kg": 34280,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 309,
+          "kg": 383,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1787,13 +1799,13 @@
       "visit_count": 105,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 18648,
+      "weight_kg": 18823,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 234,
+          "kg": 409,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1838,13 +1850,13 @@
       "visit_count": 94,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 11285,
+      "weight_kg": 11311,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1069,
+          "kg": 1095,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1891,13 +1903,13 @@
       "visit_count": 81,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 4875,
+      "weight_kg": 4898,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 119,
+          "kg": 142,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1951,7 +1963,7 @@
           "month": "2026-12",
           "kg": 96,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -1996,13 +2008,13 @@
       "visit_count": 80,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 4639,
+      "weight_kg": 4828,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 163,
+          "kg": 352,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2099,7 +2111,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2141,13 +2153,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 15511,
+      "weight_kg": 15906,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 797,
+          "kg": 1192,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2207,13 +2219,13 @@
       "visit_count": 76,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 5499,
+      "weight_kg": 5518,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 374,
+          "kg": 393,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2259,13 +2271,13 @@
       "visit_count": 95,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 9918,
+      "weight_kg": 10002,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1528,
+          "kg": 1612,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2310,8 +2322,14 @@
       "visit_count": 44,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 1894,
+      "weight_kg": 2078,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 184,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 546,
@@ -2477,13 +2495,13 @@
       "visit_count": 72,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 10934,
+      "weight_kg": 10987,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 15,
+          "kg": 68,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2529,13 +2547,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 10526,
+      "weight_kg": 10872,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 582,
+          "kg": 928,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2592,13 +2610,13 @@
       "visit_count": 88,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 8453,
+      "weight_kg": 8978,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 346,
+          "kg": 871,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2647,13 +2665,13 @@
       "visit_count": 78,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 9590,
+      "weight_kg": 9803,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 504,
+          "kg": 717,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2703,7 +2721,7 @@
           "month": "2026-12",
           "kg": 101,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2747,13 +2765,13 @@
       "visit_count": 99,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 6446,
+      "weight_kg": 6452,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 226,
+          "kg": 232,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2798,13 +2816,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 41159,
+      "weight_kg": 41883,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1988,
+          "kg": 2712,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2858,13 +2876,13 @@
       "visit_count": 63,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 3580,
+      "weight_kg": 3711,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 827,
+          "kg": 958,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -2952,13 +2970,13 @@
       "visit_count": 94,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 12239,
+      "weight_kg": 12293,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 602,
+          "kg": 656,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3003,13 +3021,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 59980,
+      "weight_kg": 64119,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1941,
+          "kg": 6080,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3058,8 +3076,14 @@
       "visit_count": 31,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 831,
+      "weight_kg": 832,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 548,
@@ -3102,13 +3126,13 @@
       "visit_count": 85,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 5458,
+      "weight_kg": 5538,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 110,
+          "kg": 190,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3152,13 +3176,13 @@
       "visit_count": 61,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 735,
+      "weight_kg": 887,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 23,
+          "kg": 175,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3204,13 +3228,13 @@
       "visit_count": 63,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 15278,
+      "weight_kg": 15530,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 346,
+          "kg": 598,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3260,13 +3284,13 @@
       "visit_count": 91,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 7661,
+      "weight_kg": 8031,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 793,
+          "kg": 1163,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3315,13 +3339,13 @@
       "visit_count": 64,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 3296,
+      "weight_kg": 3357,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 89,
+          "kg": 150,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3362,13 +3386,13 @@
       "visit_count": 104,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 4940,
+      "weight_kg": 5026,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 191,
+          "kg": 277,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3422,7 +3446,7 @@
           "month": "2026-12",
           "kg": 44,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3468,13 +3492,13 @@
       "visit_count": 100,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 7400,
+      "weight_kg": 7584,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 8,
+          "kg": 192,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3521,13 +3545,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 27619,
+      "weight_kg": 28237,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 445,
+          "kg": 1063,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3583,13 +3607,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 23036,
+      "weight_kg": 23969,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 981,
+          "kg": 1914,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3639,13 +3663,13 @@
       "visit_count": 51,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 2788,
+      "weight_kg": 2916,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 17,
+          "kg": 145,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3693,13 +3717,13 @@
       "visit_count": 104,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 13587,
+      "weight_kg": 14049,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 718,
+          "kg": 1180,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3747,13 +3771,13 @@
       "visit_count": 104,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 17840,
+      "weight_kg": 18335,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 64,
+          "kg": 559,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3799,13 +3823,13 @@
       "visit_count": 106,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 8140,
+      "weight_kg": 8895,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 219,
+          "kg": 974,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3859,8 +3883,14 @@
       "visit_count": 6,
       "first_visit": "2026-06-05",
       "last_visit": "2026-12-03",
-      "weight_kg": 285,
+      "weight_kg": 337,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 52,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 224,
@@ -3896,13 +3926,13 @@
       "visit_count": 79,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 4331,
+      "weight_kg": 4811,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 6,
+          "kg": 486,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -3947,13 +3977,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 83429,
+      "weight_kg": 84765,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2675,
+          "kg": 4011,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4008,7 +4038,7 @@
           "month": "2026-12",
           "kg": 8,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4105,13 +4135,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 23403,
+      "weight_kg": 24517,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 209,
+          "kg": 1323,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4166,13 +4196,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 15120,
+      "weight_kg": 15172,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1222,
+          "kg": 1274,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4217,13 +4247,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 21797,
+      "weight_kg": 22856,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1660,
+          "kg": 2719,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4284,13 +4314,13 @@
       "visit_count": 110,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 12864,
+      "weight_kg": 13364,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 85,
+          "kg": 585,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4336,13 +4366,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 16543,
+      "weight_kg": 17241,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 527,
+          "kg": 1225,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4437,7 +4467,7 @@
           "month": "2026-12",
           "kg": 72,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4481,8 +4511,14 @@
       "visit_count": 22,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 146,
+      "weight_kg": 468,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 322,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 1,
@@ -4524,13 +4560,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 34181,
+      "weight_kg": 34457,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 985,
+          "kg": 1261,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4582,7 +4618,7 @@
           "month": "2026-12",
           "kg": 11,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4623,13 +4659,13 @@
       "visit_count": 102,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 7276,
+      "weight_kg": 7331,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 645,
+          "kg": 700,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4673,13 +4709,13 @@
       "visit_count": 104,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 6313,
+      "weight_kg": 6341,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 93,
+          "kg": 121,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4773,13 +4809,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 23386,
+      "weight_kg": 24117,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 477,
+          "kg": 1208,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4839,13 +4875,13 @@
       "visit_count": 89,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 2959,
+      "weight_kg": 2989,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 126,
+          "kg": 156,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4896,7 +4932,7 @@
           "month": "2026-12",
           "kg": 6,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -4940,13 +4976,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 22510,
+      "weight_kg": 22683,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1263,
+          "kg": 1436,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5015,13 +5051,13 @@
       "visit_count": 39,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 3638,
+      "weight_kg": 3706,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 99,
+          "kg": 167,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5065,13 +5101,13 @@
       "visit_count": 72,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 7207,
+      "weight_kg": 7236,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 309,
+          "kg": 338,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5119,13 +5155,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 63839,
+      "weight_kg": 64754,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1783,
+          "kg": 2698,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5177,13 +5213,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 94148,
+      "weight_kg": 96102,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2351,
+          "kg": 4305,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5266,13 +5302,13 @@
       "visit_count": 98,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 25366,
+      "weight_kg": 26560,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1200,
+          "kg": 2394,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5326,13 +5362,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 70994,
+      "weight_kg": 71881,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1878,
+          "kg": 2765,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5384,13 +5420,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 21241,
+      "weight_kg": 22112,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 830,
+          "kg": 1701,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5444,13 +5480,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 144535,
+      "weight_kg": 148229,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 4044,
+          "kg": 7738,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5527,13 +5563,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 36581,
+      "weight_kg": 37142,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 721,
+          "kg": 1282,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5585,13 +5621,13 @@
       "visit_count": 71,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 2123,
+      "weight_kg": 2133,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 105,
+          "kg": 115,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5635,8 +5671,14 @@
       "visit_count": 69,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 1248,
+      "weight_kg": 1286,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 38,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 378,
@@ -5723,13 +5765,13 @@
       "visit_count": 111,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 13925,
+      "weight_kg": 14481,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 137,
+          "kg": 693,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5776,13 +5818,13 @@
       "visit_count": 92,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 5633,
+      "weight_kg": 5720,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 126,
+          "kg": 213,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5830,13 +5872,13 @@
       "visit_count": 109,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 13129,
+      "weight_kg": 13734,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 82,
+          "kg": 687,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5943,7 +5985,7 @@
           "month": "2026-12",
           "kg": 221,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -5994,13 +6036,13 @@
       "visit_count": 113,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 17682,
+      "weight_kg": 18241,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 483,
+          "kg": 1042,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6050,13 +6092,13 @@
       "visit_count": 112,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 61686,
+      "weight_kg": 62235,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1694,
+          "kg": 2243,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6128,8 +6170,14 @@
       "visit_count": 42,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 3578,
+      "weight_kg": 3650,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 72,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 1134,
@@ -6171,13 +6219,13 @@
       "visit_count": 55,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 2215,
+      "weight_kg": 2288,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 113,
+          "kg": 186,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6221,13 +6269,13 @@
       "visit_count": 94,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 13589,
+      "weight_kg": 14256,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 211,
+          "kg": 878,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6277,7 +6325,7 @@
           "month": "2026-12",
           "kg": 5,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6390,7 +6438,7 @@
           "month": "2026-12",
           "kg": 8,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         }
       ],
       "delivery_code": "290D18",
@@ -6464,7 +6512,7 @@
           "month": "2026-12",
           "kg": 230,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6511,8 +6559,14 @@
       "visit_count": 25,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 484,
+      "weight_kg": 561,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 77,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-10",
           "kg": 206,
@@ -6554,7 +6608,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6597,13 +6651,13 @@
       "visit_count": 23,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 1121,
+      "weight_kg": 1154,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 29,
+          "kg": 62,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6708,13 +6762,13 @@
       "visit_count": 93,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 11175,
+      "weight_kg": 11544,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 153,
+          "kg": 522,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6758,13 +6812,13 @@
       "visit_count": 30,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 2780,
+      "weight_kg": 2865,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 19,
+          "kg": 104,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -6828,8 +6882,14 @@
       "visit_count": 11,
       "first_visit": "2026-06-10",
       "last_visit": "2026-12-03",
-      "weight_kg": 850,
+      "weight_kg": 855,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 5,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 709,
@@ -6909,8 +6969,14 @@
       "visit_count": 22,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 333,
+      "weight_kg": 358,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 25,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 158,
@@ -6988,13 +7054,13 @@
       "visit_count": 18,
       "first_visit": "2026-07-08",
       "last_visit": "2026-12-03",
-      "weight_kg": 628,
+      "weight_kg": 637,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 399,
+          "kg": 408,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7040,8 +7106,14 @@
       "visit_count": 33,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 505,
+      "weight_kg": 510,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 5,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 429,
@@ -7089,7 +7161,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7132,8 +7204,14 @@
       "visit_count": 17,
       "first_visit": "2026-07-08",
       "last_visit": "2026-12-03",
-      "weight_kg": 1128,
+      "weight_kg": 1153,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 25,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 401,
@@ -7220,13 +7298,13 @@
       "visit_count": 107,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 11733,
+      "weight_kg": 11876,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 315,
+          "kg": 458,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7271,13 +7349,13 @@
       "visit_count": 100,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 17146,
+      "weight_kg": 17304,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 147,
+          "kg": 305,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7362,8 +7440,14 @@
       "visit_count": 69,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 9374,
+      "weight_kg": 9656,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 282,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 3450,
@@ -7499,7 +7583,7 @@
           "month": "2026-12",
           "kg": 57,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7544,13 +7628,13 @@
       "visit_count": 96,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 13132,
+      "weight_kg": 13461,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 179,
+          "kg": 508,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7646,7 +7730,7 @@
           "month": "2026-12",
           "kg": 42,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7687,13 +7771,13 @@
       "visit_count": 70,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 1381,
+      "weight_kg": 1383,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 22,
+          "kg": 24,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7737,13 +7821,13 @@
       "visit_count": 33,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 674,
+      "weight_kg": 816,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 11,
+          "kg": 153,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7790,7 +7874,7 @@
           "month": "2026-12",
           "kg": 11,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7833,13 +7917,13 @@
       "visit_count": 96,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 8171,
+      "weight_kg": 8235,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 86,
+          "kg": 150,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7893,7 +7977,7 @@
           "month": "2026-12",
           "kg": 105,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7940,7 +8024,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -7981,13 +8065,13 @@
       "visit_count": 20,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 550,
+      "weight_kg": 551,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2,
+          "kg": 3,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8034,7 +8118,7 @@
           "month": "2026-12",
           "kg": 2,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8112,7 +8196,7 @@
           "month": "2026-12",
           "kg": 3,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8194,7 +8278,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8235,13 +8319,13 @@
       "visit_count": 78,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 4468,
+      "weight_kg": 4532,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 36,
+          "kg": 100,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8402,7 +8486,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8590,13 +8674,13 @@
       "visit_count": 64,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 5134,
+      "weight_kg": 5192,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 167,
+          "kg": 225,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8688,7 +8772,7 @@
           "month": "2026-12",
           "kg": 7,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8823,7 +8907,7 @@
           "month": "2026-12",
           "kg": 79,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8873,7 +8957,7 @@
           "month": "2026-12",
           "kg": 4,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -8961,13 +9045,13 @@
       "visit_count": 36,
       "first_visit": "2026-06-09",
       "last_visit": "2026-12-03",
-      "weight_kg": 1259,
+      "weight_kg": 1293,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 28,
+          "kg": 62,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9016,7 +9100,7 @@
           "month": "2026-12",
           "kg": 152,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9113,13 +9197,13 @@
       "visit_count": 65,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 1383,
+      "weight_kg": 1396,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 3,
+          "kg": 16,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9169,7 +9253,7 @@
           "month": "2026-12",
           "kg": 309,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9212,13 +9296,13 @@
       "visit_count": 65,
       "first_visit": "2026-06-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 7609,
+      "weight_kg": 8585,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 371,
+          "kg": 1347,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9267,7 +9351,7 @@
           "month": "2026-12",
           "kg": 86,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9314,7 +9398,7 @@
           "month": "2026-12",
           "kg": 6,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9363,7 +9447,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9400,8 +9484,14 @@
       "visit_count": 39,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 1147,
+      "weight_kg": 1195,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 48,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 916,
@@ -9486,13 +9576,13 @@
       "visit_count": 59,
       "first_visit": "2026-06-05",
       "last_visit": "2026-12-03",
-      "weight_kg": 6993,
+      "weight_kg": 6995,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 331,
+          "kg": 333,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9537,13 +9627,13 @@
       "visit_count": 62,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 5878,
+      "weight_kg": 5928,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 230,
+          "kg": 280,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9592,7 +9682,7 @@
           "month": "2026-12",
           "kg": 22,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9719,7 +9809,7 @@
           "month": "2026-12",
           "kg": 643,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9787,13 +9877,13 @@
       "visit_count": 15,
       "first_visit": "2026-06-24",
       "last_visit": "2026-12-03",
-      "weight_kg": 996,
+      "weight_kg": 1103,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 228,
+          "kg": 335,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -9911,8 +10001,14 @@
       "visit_count": 11,
       "first_visit": "2026-06-10",
       "last_visit": "2026-12-03",
-      "weight_kg": 48,
+      "weight_kg": 131,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 83,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 19,
@@ -10142,7 +10238,7 @@
           "month": "2026-12",
           "kg": 25,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -10187,8 +10283,14 @@
       "visit_count": 12,
       "first_visit": "2026-06-11",
       "last_visit": "2026-12-03",
-      "weight_kg": 2,
+      "weight_kg": 44,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 42,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 2,
@@ -10225,7 +10327,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-09",
@@ -10387,13 +10489,13 @@
       "visit_count": 54,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 4305,
+      "weight_kg": 4552,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 398,
+          "kg": 645,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -10657,8 +10759,14 @@
       "visit_count": 10,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 259,
+      "weight_kg": 288,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 29,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 259,
@@ -10758,13 +10866,13 @@
       "visit_count": 54,
       "first_visit": "2026-06-02",
       "last_visit": "2026-12-03",
-      "weight_kg": 3279,
+      "weight_kg": 3283,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 1,
+          "kg": 5,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -10846,8 +10954,14 @@
       "visit_count": 45,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 592,
+      "weight_kg": 594,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 2,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 233,
@@ -10895,7 +11009,7 @@
           "month": "2026-12",
           "kg": 258,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -10942,7 +11056,7 @@
           "month": "2026-12",
           "kg": 2,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11033,7 +11147,7 @@
           "month": "2026-12",
           "kg": 44,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11291,8 +11405,14 @@
       "visit_count": 33,
       "first_visit": "2026-06-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 1749,
+      "weight_kg": 1750,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 1121,
@@ -11457,7 +11577,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11525,7 +11645,7 @@
           "month": "2026-12",
           "kg": 24,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11572,7 +11692,7 @@
           "month": "2026-12",
           "kg": 10,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11684,13 +11804,13 @@
       "visit_count": 26,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 1480,
+      "weight_kg": 1520,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 84,
+          "kg": 124,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -11807,7 +11927,7 @@
           "month": "2026-12",
           "kg": 30,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-10",
@@ -11963,7 +12083,7 @@
           "month": "2026-12",
           "kg": 454,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -12161,8 +12281,14 @@
       "visit_count": 22,
       "first_visit": "2026-05-25",
       "last_visit": "2026-12-03",
-      "weight_kg": 733,
+      "weight_kg": 787,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 54,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 409,
@@ -12259,13 +12385,13 @@
       "visit_count": 26,
       "first_visit": "2026-06-08",
       "last_visit": "2026-12-03",
-      "weight_kg": 1996,
+      "weight_kg": 1997,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 71,
+          "kg": 72,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -12711,7 +12837,7 @@
           "month": "2026-12",
           "kg": 4,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -12922,7 +13048,7 @@
           "month": "2026-12",
           "kg": 15,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -13065,7 +13191,7 @@
           "month": "2026-12",
           "kg": 29,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -13313,7 +13439,7 @@
           "month": "2026-12",
           "kg": 7,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -13372,8 +13498,14 @@
       "visit_count": 11,
       "first_visit": "2026-07-16",
       "last_visit": "2026-12-03",
-      "weight_kg": 148,
+      "weight_kg": 161,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 13,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-11",
           "kg": 2,
@@ -13725,13 +13857,13 @@
       "visit_count": 5,
       "first_visit": "2026-07-31",
       "last_visit": "2026-12-03",
-      "weight_kg": 5,
+      "weight_kg": 6,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2,
+          "kg": 3,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-09",
@@ -13784,8 +13916,14 @@
       "visit_count": 5,
       "first_visit": "2026-08-04",
       "last_visit": "2026-12-03",
-      "weight_kg": 250,
+      "weight_kg": 258,
       "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 8,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        },
         {
           "month": "2026-09",
           "kg": 250,
@@ -13962,13 +14100,13 @@
       "visit_count": 19,
       "first_visit": "2026-09-16",
       "last_visit": "2026-12-03",
-      "weight_kg": 2823,
+      "weight_kg": 3082,
       "weight_months": [
         {
           "month": "2026-12",
-          "kg": 2,
+          "kg": 261,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -14209,7 +14347,7 @@
           "month": "2026-12",
           "kg": 3,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -14398,7 +14536,7 @@
           "month": "2026-12",
           "kg": 286,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-10",
@@ -14631,7 +14769,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -15022,7 +15160,7 @@
           "month": "2026-12",
           "kg": 1,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         },
         {
           "month": "2026-11",
@@ -15144,7 +15282,7 @@
           "month": "2026-12",
           "kg": 150,
           "start": "2026-12-01",
-          "end": "2026-12-02"
+          "end": "2026-12-03"
         }
       ],
       "delivery_code": "174QJH",
@@ -15167,8 +15305,15 @@
       "visit_count": 1,
       "first_visit": "2026-12-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 0,
-      "weight_months": [],
+      "weight_kg": 1,
+      "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 1,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        }
+      ],
       "delivery_code": "053KAD",
       "master_course": "柏2T",
       "map_course": "柏2T.5O",
@@ -15190,8 +15335,15 @@
       "visit_count": 1,
       "first_visit": "2026-12-03",
       "last_visit": "2026-12-03",
-      "weight_kg": 0,
-      "weight_months": [],
+      "weight_kg": 2,
+      "weight_months": [
+        {
+          "month": "2026-12",
+          "kg": 2,
+          "start": "2026-12-01",
+          "end": "2026-12-03"
+        }
+      ],
       "delivery_code": "053R43",
       "master_course": "千Bカ",
       "map_course": "千Bカ",
@@ -15242,7 +15394,7 @@
   "visit_period_start": "2026-05-25",
   "visit_period_end": "2026-12-03",
   "weight_period_start": "2026-09-01",
-  "weight_period_end": "2026-12-02",
+  "weight_period_end": "2026-12-03",
   "course_merges": {
     "柏2T.5O": {
       "label": "柏2T+5O（4t）",
