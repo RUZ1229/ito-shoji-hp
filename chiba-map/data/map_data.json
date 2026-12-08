@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:10:38",
+  "generated": "2026-12-08T15:09:21",
   "map_variant": "社内",
   "map_variant_label": "正本（8765）",
   "master_source": "AI化/コース別配車/現場マスタ.json",
@@ -149,9 +149,9 @@
       "lng": 140.590515,
       "color": "hsl(180, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 64,
+      "visit_count": 65,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5136,
       "weight_months": [
         {
@@ -198,9 +198,9 @@
       "lng": 140.700321,
       "color": "hsl(180, 72%, 46%)",
       "geocode_source": "gsi_oaza_offset",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 33733,
       "weight_months": [
         {
@@ -260,7 +260,7 @@
       "geocode_source": "gsi",
       "visit_count": 26,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 140,
       "weight_months": [
         {
@@ -309,7 +309,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 28,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1824,
       "weight_months": [
         {
@@ -357,9 +357,9 @@
       "lng": 140.32756,
       "color": "hsl(39, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 36,
+      "visit_count": 37,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 677,
       "weight_months": [
         {
@@ -409,7 +409,7 @@
       "geocode_source": "gsi",
       "visit_count": 16,
       "first_visit": "2026-07-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1597,
       "weight_months": [
         {
@@ -454,7 +454,7 @@
       "geocode_source": "gsi",
       "visit_count": 25,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2507,
       "weight_months": [
         {
@@ -503,9 +503,9 @@
       "lng": 140.312439,
       "color": "hsl(39, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 76,
+      "visit_count": 77,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6442,
       "weight_months": [
         {
@@ -561,7 +561,7 @@
       "geocode_source": "gsi",
       "visit_count": 21,
       "first_visit": "2026-08-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3897,
       "weight_months": [
         {
@@ -611,7 +611,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-07-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3,
       "weight_months": [
         {
@@ -647,7 +647,7 @@
       "geocode_source": "gsi",
       "visit_count": 50,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 523,
       "weight_months": [
         {
@@ -695,9 +695,9 @@
       "lng": 140.230438,
       "color": "hsl(39, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9722,
       "weight_months": [
         {
@@ -751,9 +751,9 @@
       "lng": 140.342209,
       "color": "hsl(207, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 111,
+      "visit_count": 112,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 17144,
       "weight_months": [
         {
@@ -805,9 +805,9 @@
       "lng": 140.141602,
       "color": "hsl(207, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 18543,
       "weight_months": [
         {
@@ -856,9 +856,9 @@
       "lng": 140.14418,
       "color": "hsl(207, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 79,
+      "visit_count": 80,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4600,
       "weight_months": [
         {
@@ -908,9 +908,9 @@
       "lng": 140.203751,
       "color": "hsl(207, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 35,
+      "visit_count": 36,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2047,
       "weight_months": [
         {
@@ -961,9 +961,9 @@
       "lng": 140.060181,
       "color": "hsl(207, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 42166,
       "weight_months": [
         {
@@ -1013,9 +1013,9 @@
       "lng": 140.058777,
       "color": "hsl(175, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 100,
+      "visit_count": 101,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9451,
       "weight_months": [
         {
@@ -1064,9 +1064,9 @@
       "lng": 140.022659,
       "color": "hsl(175, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 113,
+      "visit_count": 114,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11862,
       "weight_months": [
         {
@@ -1127,9 +1127,9 @@
       "lng": 140.06395,
       "color": "hsl(175, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 37,
+      "visit_count": 38,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1122,
       "weight_months": [
         {
@@ -1169,9 +1169,9 @@
       "lng": 140.142838,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 99,
+      "visit_count": 100,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4173,
       "weight_months": [
         {
@@ -1221,7 +1221,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-10-21",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4,
       "weight_months": [
         {
@@ -1263,7 +1263,7 @@
       "geocode_source": "gsi",
       "visit_count": 77,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3195,
       "weight_months": [
         {
@@ -1320,7 +1320,7 @@
       "geocode_source": "gsi",
       "visit_count": 16,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 359,
       "weight_months": [
         {
@@ -1364,7 +1364,7 @@
       "geocode_source": "gsi",
       "visit_count": 79,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6256,
       "weight_months": [
         {
@@ -1419,7 +1419,7 @@
       "geocode_source": "gsi",
       "visit_count": 91,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2249,
       "weight_months": [
         {
@@ -1468,7 +1468,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-07-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 251,
       "weight_months": [
         {
@@ -1512,7 +1512,7 @@
       "geocode_source": "gsi",
       "visit_count": 71,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3364,
       "weight_months": [
         {
@@ -1560,9 +1560,9 @@
       "lng": 140.103882,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 31,
+      "visit_count": 32,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2595,
       "weight_months": [
         {
@@ -1609,7 +1609,7 @@
       "geocode_source": "gsi",
       "visit_count": 53,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2348,
       "weight_months": [
         {
@@ -1657,9 +1657,9 @@
       "lng": 140.178955,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 98,
+      "visit_count": 99,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 8093,
       "weight_months": [
         {
@@ -1709,9 +1709,9 @@
       "lng": 140.152344,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 104,
+      "visit_count": 105,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5950,
       "weight_months": [
         {
@@ -1759,9 +1759,9 @@
       "lng": 140.150116,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 91,
+      "visit_count": 92,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 34914,
       "weight_months": [
         {
@@ -1809,9 +1809,9 @@
       "lng": 140.521179,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 107,
+      "visit_count": 108,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 19537,
       "weight_months": [
         {
@@ -1860,9 +1860,9 @@
       "lng": 140.646973,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 95,
+      "visit_count": 96,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11360,
       "weight_months": [
         {
@@ -1913,9 +1913,9 @@
       "lng": 140.600128,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 83,
+      "visit_count": 84,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4901,
       "weight_months": [
         {
@@ -1969,7 +1969,7 @@
       "geocode_source": "gsi",
       "visit_count": 41,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 735,
       "weight_months": [
         {
@@ -2018,9 +2018,9 @@
       "lng": 140.839813,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 81,
+      "visit_count": 82,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4885,
       "weight_months": [
         {
@@ -2072,7 +2072,7 @@
       "geocode_source": "gsi",
       "visit_count": 36,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 945,
       "weight_months": [
         {
@@ -2115,9 +2115,9 @@
       "lng": 140.06522,
       "color": "hsl(175, 72%, 46%)",
       "geocode_source": "gsi_oaza_offset",
-      "visit_count": 51,
+      "visit_count": 52,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2077,
       "weight_months": [
         {
@@ -2163,9 +2163,9 @@
       "lng": 140.294785,
       "color": "hsl(39, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 16701,
       "weight_months": [
         {
@@ -2231,7 +2231,7 @@
       "geocode_source": "gsi",
       "visit_count": 78,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5539,
       "weight_months": [
         {
@@ -2283,7 +2283,7 @@
       "geocode_source": "gsi",
       "visit_count": 97,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11005,
       "weight_months": [
         {
@@ -2334,7 +2334,7 @@
       "geocode_source": "gsi",
       "visit_count": 45,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2110,
       "weight_months": [
         {
@@ -2379,9 +2379,9 @@
       "lng": 139.91066,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 40,
+      "visit_count": 41,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1013,
       "weight_months": [
         {
@@ -2424,7 +2424,7 @@
       "geocode_source": "gsi",
       "visit_count": 32,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 578,
       "weight_months": [
         {
@@ -2465,9 +2465,9 @@
       "lng": 139.977997,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 32,
+      "visit_count": 33,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 104,
       "weight_months": [
         {
@@ -2505,9 +2505,9 @@
       "lng": 139.979385,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 73,
+      "visit_count": 74,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11295,
       "weight_months": [
         {
@@ -2557,9 +2557,9 @@
       "lng": 139.962219,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11130,
       "weight_months": [
         {
@@ -2620,9 +2620,9 @@
       "lng": 140.004074,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 90,
+      "visit_count": 91,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9061,
       "weight_months": [
         {
@@ -2661,6 +2661,7 @@
         "マテックス（ 株） 特販部 イト ウ",
         "マテックス特販イトウ ＦＳ",
         "マテ特販部イトウＭＳＣアイエス",
+        "マテックス特販イトウ　サン中央",
         "マテックスイトウ"
       ]
     },
@@ -2677,7 +2678,7 @@
       "geocode_source": "gsi",
       "visit_count": 80,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 10779,
       "weight_months": [
         {
@@ -2727,7 +2728,7 @@
       "geocode_source": "gsi",
       "visit_count": 33,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 746,
       "weight_months": [
         {
@@ -2777,7 +2778,7 @@
       "geocode_source": "gsi",
       "visit_count": 100,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6500,
       "weight_months": [
         {
@@ -2826,9 +2827,9 @@
       "lng": 139.94191,
       "color": "hsl(13, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 42822,
       "weight_months": [
         {
@@ -2886,9 +2887,9 @@
       "lng": 139.940994,
       "color": "hsl(13, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 64,
+      "visit_count": 65,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3712,
       "weight_months": [
         {
@@ -2945,7 +2946,7 @@
       "geocode_source": "gsi",
       "visit_count": 20,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 51,
       "weight_months": [
         {
@@ -2982,7 +2983,7 @@
       "geocode_source": "gsi",
       "visit_count": 96,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 12640,
       "weight_months": [
         {
@@ -3031,9 +3032,9 @@
       "lng": 139.93457,
       "color": "hsl(13, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 66077,
       "weight_months": [
         {
@@ -3088,7 +3089,7 @@
       "geocode_source": "gsi",
       "visit_count": 31,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 832,
       "weight_months": [
         {
@@ -3136,9 +3137,9 @@
       "lng": 139.797073,
       "color": "hsl(13, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 87,
+      "visit_count": 88,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5699,
       "weight_months": [
         {
@@ -3186,9 +3187,9 @@
       "lng": 139.955231,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 61,
+      "visit_count": 62,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 887,
       "weight_months": [
         {
@@ -3238,9 +3239,9 @@
       "lng": 139.952606,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 65,
+      "visit_count": 66,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 15652,
       "weight_months": [
         {
@@ -3294,9 +3295,9 @@
       "lng": 140.018982,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 93,
+      "visit_count": 94,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 8672,
       "weight_months": [
         {
@@ -3349,9 +3350,9 @@
       "lng": 140.021378,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 65,
+      "visit_count": 66,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3358,
       "weight_months": [
         {
@@ -3396,9 +3397,9 @@
       "lng": 139.995178,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 105,
+      "visit_count": 106,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5104,
       "weight_months": [
         {
@@ -3452,7 +3453,7 @@
       "geocode_source": "gsi",
       "visit_count": 88,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3856,
       "weight_months": [
         {
@@ -3502,9 +3503,9 @@
       "lng": 140.240448,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 102,
+      "visit_count": 103,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7990,
       "weight_months": [
         {
@@ -3555,9 +3556,9 @@
       "lng": 140.113174,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 29381,
       "weight_months": [
         {
@@ -3617,9 +3618,9 @@
       "lng": 140.099202,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi_oaza_offset",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 25394,
       "weight_months": [
         {
@@ -3673,9 +3674,9 @@
       "lng": 140.092545,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 53,
+      "visit_count": 54,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3215,
       "weight_months": [
         {
@@ -3727,9 +3728,9 @@
       "lng": 140.283905,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 105,
+      "visit_count": 106,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 14115,
       "weight_months": [
         {
@@ -3781,9 +3782,9 @@
       "lng": 140.005997,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 105,
+      "visit_count": 106,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 19363,
       "weight_months": [
         {
@@ -3833,9 +3834,9 @@
       "lng": 140.064377,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 108,
+      "visit_count": 109,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 8942,
       "weight_months": [
         {
@@ -3895,7 +3896,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 337,
       "weight_months": [
         {
@@ -3936,9 +3937,9 @@
       "lng": 140.216324,
       "color": "hsl(55, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 80,
+      "visit_count": 81,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4846,
       "weight_months": [
         {
@@ -3987,9 +3988,9 @@
       "lng": 140.004745,
       "color": "hsl(55, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 86850,
       "weight_months": [
         {
@@ -4042,9 +4043,9 @@
       "lng": 139.905991,
       "color": "hsl(55, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 106,
+      "visit_count": 107,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11768,
       "weight_months": [
         {
@@ -4103,7 +4104,7 @@
       "geocode_source": "gsi",
       "visit_count": 23,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1221,
       "weight_months": [
         {
@@ -4151,9 +4152,9 @@
       "lng": 139.963684,
       "color": "hsl(69, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 26239,
       "weight_months": [
         {
@@ -4212,9 +4213,9 @@
       "lng": 139.949768,
       "color": "hsl(69, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 16025,
       "weight_months": [
         {
@@ -4263,9 +4264,9 @@
       "lng": 139.934799,
       "color": "hsl(69, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 24444,
       "weight_months": [
         {
@@ -4330,9 +4331,9 @@
       "lng": 139.839676,
       "color": "hsl(69, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 112,
+      "visit_count": 113,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 13800,
       "weight_months": [
         {
@@ -4382,9 +4383,9 @@
       "lng": 140.454697,
       "color": "hsl(83, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 17888,
       "weight_months": [
         {
@@ -4449,7 +4450,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-07-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 447,
       "weight_months": [
         {
@@ -4479,7 +4480,7 @@
       "geocode_source": "gsi",
       "visit_count": 52,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4095,
       "weight_months": [
         {
@@ -4529,7 +4530,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 468,
       "weight_months": [
         {
@@ -4576,9 +4577,9 @@
       "lng": 140.479446,
       "color": "hsl(83, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 34515,
       "weight_months": [
         {
@@ -4630,7 +4631,7 @@
       "geocode_source": "gsi",
       "visit_count": 23,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 486,
       "weight_months": [
         {
@@ -4675,9 +4676,9 @@
       "lng": 140.528931,
       "color": "hsl(83, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 104,
+      "visit_count": 105,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7480,
       "weight_months": [
         {
@@ -4725,9 +4726,9 @@
       "lng": 140.471039,
       "color": "hsl(83, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 106,
+      "visit_count": 107,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6517,
       "weight_months": [
         {
@@ -4783,7 +4784,7 @@
       "geocode_source": "gsi",
       "visit_count": 38,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2764,
       "weight_months": [
         {
@@ -4825,9 +4826,9 @@
       "lng": 140.319794,
       "color": "hsl(96, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 25179,
       "weight_months": [
         {
@@ -4893,7 +4894,7 @@
       "geocode_source": "gsi",
       "visit_count": 91,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3083,
       "weight_months": [
         {
@@ -4942,9 +4943,9 @@
       "lng": 140.34082,
       "color": "hsl(96, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 40,
+      "visit_count": 41,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 384,
       "weight_months": [
         {
@@ -4992,9 +4993,9 @@
       "lng": 140.141327,
       "color": "hsl(110, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 23953,
       "weight_months": [
         {
@@ -5067,9 +5068,9 @@
       "lng": 140.140244,
       "color": "hsl(110, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 40,
+      "visit_count": 41,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3944,
       "weight_months": [
         {
@@ -5119,7 +5120,7 @@
       "geocode_source": "gsi",
       "visit_count": 73,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7505,
       "weight_months": [
         {
@@ -5171,9 +5172,9 @@
       "lng": 140.212326,
       "color": "hsl(110, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 66538,
       "weight_months": [
         {
@@ -5229,9 +5230,9 @@
       "lng": 140.114563,
       "color": "hsl(124, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 98437,
       "weight_months": [
         {
@@ -5318,9 +5319,9 @@
       "lng": 140.105713,
       "color": "hsl(124, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 100,
+      "visit_count": 101,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 28633,
       "weight_months": [
         {
@@ -5379,9 +5380,9 @@
       "lng": 140.178421,
       "color": "hsl(138, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 75444,
       "weight_months": [
         {
@@ -5437,9 +5438,9 @@
       "lng": 140.063858,
       "color": "hsl(138, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 23097,
       "weight_months": [
         {
@@ -5497,9 +5498,9 @@
       "lng": 140.028168,
       "color": "hsl(152, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 151862,
       "weight_months": [
         {
@@ -5580,9 +5581,9 @@
       "lng": 139.942963,
       "color": "hsl(166, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 38131,
       "weight_months": [
         {
@@ -5638,9 +5639,9 @@
       "lng": 139.950745,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 73,
+      "visit_count": 74,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2142,
       "weight_months": [
         {
@@ -5688,9 +5689,9 @@
       "lng": 139.840195,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 71,
+      "visit_count": 72,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1348,
       "weight_months": [
         {
@@ -5740,7 +5741,7 @@
       "geocode_source": "gsi",
       "visit_count": 44,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 781,
       "weight_months": [
         {
@@ -5782,9 +5783,9 @@
       "lng": 139.861298,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 113,
+      "visit_count": 114,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 14872,
       "weight_months": [
         {
@@ -5835,9 +5836,9 @@
       "lng": 140.17662,
       "color": "hsl(304, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 94,
+      "visit_count": 95,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5869,
       "weight_months": [
         {
@@ -5889,9 +5890,9 @@
       "lng": 139.925903,
       "color": "hsl(318, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 110,
+      "visit_count": 111,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 13757,
       "weight_months": [
         {
@@ -5953,9 +5954,9 @@
       "lng": 139.84201,
       "color": "hsl(318, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 37,
+      "visit_count": 38,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 508,
       "weight_months": [
         {
@@ -5996,9 +5997,9 @@
       "lng": 139.913452,
       "color": "hsl(332, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 102,
+      "visit_count": 103,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7864,
       "weight_months": [
         {
@@ -6053,9 +6054,9 @@
       "lng": 139.939941,
       "color": "hsl(332, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 115,
+      "visit_count": 116,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 18991,
       "weight_months": [
         {
@@ -6109,9 +6110,9 @@
       "lng": 139.917847,
       "color": "hsl(346, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 114,
+      "visit_count": 115,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 63519,
       "weight_months": [
         {
@@ -6189,7 +6190,7 @@
       "geocode_source": "gsi",
       "visit_count": 43,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3743,
       "weight_months": [
         {
@@ -6236,9 +6237,9 @@
       "lng": 139.975433,
       "color": "hsl(346, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 56,
+      "visit_count": 57,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2290,
       "weight_months": [
         {
@@ -6286,9 +6287,9 @@
       "lng": 140.047871,
       "color": "hsl(346, 72%, 46%)",
       "geocode_source": "gsi_oaza_offset",
-      "visit_count": 96,
+      "visit_count": 97,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 15121,
       "weight_months": [
         {
@@ -6338,7 +6339,7 @@
       "geocode_source": "gsi",
       "visit_count": 39,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2094,
       "weight_months": [
         {
@@ -6389,7 +6390,7 @@
       "geocode_source": "gsi",
       "visit_count": 17,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Aア",
@@ -6410,7 +6411,7 @@
       "geocode_source": "gsi",
       "visit_count": 45,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 388,
       "weight_months": [
         {
@@ -6457,7 +6458,7 @@
       "geocode_source": "gsi",
       "visit_count": 12,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 8,
       "weight_months": [
         {
@@ -6488,7 +6489,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 512,
       "weight_months": [
         {
@@ -6529,9 +6530,9 @@
       "lng": 140.027527,
       "color": "hsl(13, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 52,
+      "visit_count": 53,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4299,
       "weight_months": [
         {
@@ -6584,7 +6585,7 @@
       "geocode_source": "gsi",
       "visit_count": 26,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 597,
       "weight_months": [
         {
@@ -6627,7 +6628,7 @@
       "geocode_source": "gsi",
       "visit_count": 27,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 297,
       "weight_months": [
         {
@@ -6676,7 +6677,7 @@
       "geocode_source": "gsi",
       "visit_count": 24,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1273,
       "weight_months": [
         {
@@ -6725,7 +6726,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 1,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Bキ",
@@ -6746,7 +6747,7 @@
       "geocode_source": "gsi",
       "visit_count": 23,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 973,
       "weight_months": [
         {
@@ -6785,9 +6786,9 @@
       "lng": 140.060562,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 95,
+      "visit_count": 96,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 11793,
       "weight_months": [
         {
@@ -6837,7 +6838,7 @@
       "geocode_source": "gsi",
       "visit_count": 31,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3083,
       "weight_months": [
         {
@@ -6886,7 +6887,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Dタ",
@@ -6907,7 +6908,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 855,
       "weight_months": [
         {
@@ -6954,7 +6955,7 @@
       "geocode_source": "gsi",
       "visit_count": 16,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 341,
       "weight_months": [
         {
@@ -6994,7 +6995,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 358,
       "weight_months": [
         {
@@ -7044,7 +7045,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 25,
       "weight_months": [
         {
@@ -7079,7 +7080,7 @@
       "geocode_source": "gsi",
       "visit_count": 18,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 637,
       "weight_months": [
         {
@@ -7129,9 +7130,9 @@
       "lng": 140.697659,
       "color": "hsl(180, 72%, 46%)",
       "geocode_source": "gsi_oaza_offset",
-      "visit_count": 34,
+      "visit_count": 35,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 645,
       "weight_months": [
         {
@@ -7178,9 +7179,9 @@
       "lng": 140.605469,
       "color": "hsl(180, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 22,
+      "visit_count": 23,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 462,
       "weight_months": [
         {
@@ -7229,7 +7230,7 @@
       "geocode_source": "gsi",
       "visit_count": 17,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1153,
       "weight_months": [
         {
@@ -7277,7 +7278,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1177,
       "weight_months": [
         {
@@ -7321,9 +7322,9 @@
       "lng": 140.310165,
       "color": "hsl(200, 75%, 48%)",
       "geocode_source": "gsi",
-      "visit_count": 109,
+      "visit_count": 110,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 12850,
       "weight_months": [
         {
@@ -7374,7 +7375,7 @@
       "geocode_source": "gsi",
       "visit_count": 102,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 17853,
       "weight_months": [
         {
@@ -7428,7 +7429,7 @@
       "geocode_source": "gsi",
       "visit_count": 9,
       "first_visit": "2026-06-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 317,
       "weight_months": [
         {
@@ -7463,9 +7464,9 @@
       "lng": 140.165329,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 69,
+      "visit_count": 70,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9656,
       "weight_months": [
         {
@@ -7515,7 +7516,7 @@
       "geocode_source": "gsi",
       "visit_count": 36,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3328,
       "weight_months": [
         {
@@ -7567,7 +7568,7 @@
       "geocode_source": "gsi",
       "visit_count": 18,
       "first_visit": "2026-06-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 851,
       "weight_months": [
         {
@@ -7606,9 +7607,9 @@
       "lng": 140.14447,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 56,
+      "visit_count": 57,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5211,
       "weight_months": [
         {
@@ -7659,7 +7660,7 @@
       "geocode_source": "gsi",
       "visit_count": 98,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 13785,
       "weight_months": [
         {
@@ -7710,9 +7711,9 @@
       "lng": 140.360352,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 23,
+      "visit_count": 24,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 587,
       "weight_months": [
         {
@@ -7755,7 +7756,7 @@
       "geocode_source": "gsi",
       "visit_count": 44,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2511,
       "weight_months": [
         {
@@ -7800,9 +7801,9 @@
       "lng": 140.648117,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 72,
+      "visit_count": 73,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1387,
       "weight_months": [
         {
@@ -7852,7 +7853,7 @@
       "geocode_source": "gsi",
       "visit_count": 34,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 861,
       "weight_months": [
         {
@@ -7899,7 +7900,7 @@
       "geocode_source": "gsi",
       "visit_count": 60,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1111,
       "weight_months": [
         {
@@ -7946,9 +7947,9 @@
       "lng": 139.87146,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 97,
+      "visit_count": 98,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 8271,
       "weight_months": [
         {
@@ -8002,7 +8003,7 @@
       "geocode_source": "gsi",
       "visit_count": 45,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1232,
       "weight_months": [
         {
@@ -8049,7 +8050,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 20,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 74,
       "weight_months": [
         {
@@ -8096,7 +8097,7 @@
       "geocode_source": "gsi",
       "visit_count": 20,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 551,
       "weight_months": [
         {
@@ -8141,9 +8142,9 @@
       "lng": 140.05484,
       "color": "hsl(318, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 44,
+      "visit_count": 45,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 568,
       "weight_months": [
         {
@@ -8192,7 +8193,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 269,
       "weight_months": [
         {
@@ -8219,9 +8220,9 @@
       "lng": 139.923248,
       "color": "hsl(346, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 29,
+      "visit_count": 30,
       "first_visit": "2026-07-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 829,
       "weight_months": [
         {
@@ -8268,7 +8269,7 @@
       "geocode_source": "gsi",
       "visit_count": 18,
       "first_visit": "2026-06-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 243,
       "weight_months": [
         {
@@ -8303,7 +8304,7 @@
       "geocode_source": "gsi",
       "visit_count": 32,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1510,
       "weight_months": [
         {
@@ -8348,9 +8349,9 @@
       "lng": 140.155258,
       "color": "hsl(69, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 79,
+      "visit_count": 80,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4900,
       "weight_months": [
         {
@@ -8401,7 +8402,7 @@
       "geocode_source": "gsi",
       "visit_count": 29,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1552,
       "weight_months": [
         {
@@ -8446,7 +8447,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-13",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 168,
       "weight_months": [
         {
@@ -8478,7 +8479,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 32,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 538,
       "weight_months": [
         {
@@ -8519,7 +8520,7 @@
       "geocode_source": "gsi",
       "visit_count": 27,
       "first_visit": "2026-06-29",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 676,
       "weight_months": [
         {
@@ -8567,7 +8568,7 @@
       "geocode_source": "gsi",
       "visit_count": 30,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 403,
       "weight_months": [
         {
@@ -8609,7 +8610,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-29",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4,
       "weight_months": [
         {
@@ -8636,9 +8637,9 @@
       "lng": 140.131714,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 24,
+      "visit_count": 25,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 859,
       "weight_months": [
         {
@@ -8687,7 +8688,7 @@
       "geocode_source": "gsi",
       "visit_count": 14,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 368,
       "weight_months": [
         {
@@ -8717,9 +8718,9 @@
       "lng": 140.146393,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 66,
+      "visit_count": 67,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 5458,
       "weight_months": [
         {
@@ -8774,7 +8775,7 @@
       "geocode_source": "gsi",
       "visit_count": 30,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1452,
       "weight_months": [
         {
@@ -8811,7 +8812,7 @@
       "geocode_source": "gsi",
       "visit_count": 61,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2259,
       "weight_months": [
         {
@@ -8858,7 +8859,7 @@
       "geocode_source": "gsi",
       "visit_count": 56,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 559,
       "weight_months": [
         {
@@ -8908,7 +8909,7 @@
       "geocode_source": "gsi",
       "visit_count": 56,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1316,
       "weight_months": [
         {
@@ -8950,9 +8951,9 @@
       "lng": 139.856216,
       "color": "hsl(318, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 41,
+      "visit_count": 42,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1840,
       "weight_months": [
         {
@@ -9002,7 +9003,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 261,
       "weight_months": [
         {
@@ -9050,9 +9051,9 @@
       "lng": 139.958191,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 52,
+      "visit_count": 53,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2791,
       "weight_months": [
         {
@@ -9102,7 +9103,7 @@
       "geocode_source": "gsi",
       "visit_count": 36,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1293,
       "weight_months": [
         {
@@ -9149,9 +9150,9 @@
       "lng": 140.374207,
       "color": "hsl(96, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 45,
+      "visit_count": 46,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1265,
       "weight_months": [
         {
@@ -9201,7 +9202,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-06-26",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2,
       "weight_months": [
         {
@@ -9232,7 +9233,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏1I",
@@ -9252,9 +9253,9 @@
       "lng": 140.07399,
       "color": "hsl(175, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 66,
+      "visit_count": 67,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1537,
       "weight_months": [
         {
@@ -9302,9 +9303,9 @@
       "lng": 140.113678,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 38,
+      "visit_count": 39,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1860,
       "weight_months": [
         {
@@ -9351,9 +9352,9 @@
       "lng": 140.11377,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 67,
+      "visit_count": 68,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9051,
       "weight_months": [
         {
@@ -9402,7 +9403,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 64,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7808,
       "weight_months": [
         {
@@ -9447,9 +9448,9 @@
       "lng": 139.873749,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 28,
+      "visit_count": 29,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 195,
       "weight_months": [
         {
@@ -9498,7 +9499,7 @@
       "geocode_source": "gsi",
       "visit_count": 23,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 132,
       "weight_months": [
         {
@@ -9539,9 +9540,9 @@
       "lng": 139.924103,
       "color": "hsl(318, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 39,
+      "visit_count": 40,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1195,
       "weight_months": [
         {
@@ -9590,7 +9591,7 @@
       "geocode_source": "gsi",
       "visit_count": 21,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 214,
       "weight_months": [
         {
@@ -9631,9 +9632,9 @@
       "lng": 139.937759,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 60,
+      "visit_count": 61,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 7628,
       "weight_months": [
         {
@@ -9684,7 +9685,7 @@
       "geocode_source": "gsi",
       "visit_count": 64,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6816,
       "weight_months": [
         {
@@ -9733,7 +9734,7 @@
       "geocode_source": "gsi",
       "visit_count": 27,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3151,
       "weight_months": [
         {
@@ -9782,7 +9783,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 466,
       "weight_months": [
         {
@@ -9815,9 +9816,9 @@
       "lng": 140.309158,
       "color": "hsl(96, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 36,
+      "visit_count": 37,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 324,
       "weight_months": [
         {
@@ -9866,7 +9867,7 @@
       "geocode_source": "gsi",
       "visit_count": 44,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6084,
       "weight_months": [
         {
@@ -9917,7 +9918,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Dチ",
@@ -9940,7 +9941,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-06-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1103,
       "weight_months": [
         {
@@ -9983,7 +9984,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1663,
       "weight_months": [
         {
@@ -10028,7 +10029,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 515,
       "weight_months": [
         {
@@ -10064,7 +10065,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 131,
       "weight_months": [
         {
@@ -10107,7 +10108,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-06-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 903,
       "weight_months": [
         {
@@ -10145,7 +10146,7 @@
       "geocode_source": "gsi",
       "visit_count": 9,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 118,
       "weight_months": [
         {
@@ -10178,9 +10179,9 @@
       "lng": 140.679123,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 21,
+      "visit_count": 22,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1539,
       "weight_months": [
         {
@@ -10224,7 +10225,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 28,
       "weight_months": [
         {
@@ -10252,7 +10253,7 @@
       "geocode_source": "gsi",
       "visit_count": 10,
       "first_visit": "2026-06-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 145,
       "weight_months": [
         {
@@ -10293,9 +10294,9 @@
       "lng": 139.971573,
       "color": "hsl(346, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 57,
+      "visit_count": 58,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1925,
       "weight_months": [
         {
@@ -10346,7 +10347,7 @@
       "geocode_source": "gsi",
       "visit_count": 12,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 44,
       "weight_months": [
         {
@@ -10382,9 +10383,9 @@
       "lng": 140.066727,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 9,
+      "visit_count": 10,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4,
       "weight_months": [
         {
@@ -10422,7 +10423,7 @@
       "geocode_source": "gsi",
       "visit_count": 37,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1066,
       "weight_months": [
         {
@@ -10468,7 +10469,7 @@
       "geocode_source": "gsi",
       "visit_count": 21,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 665,
       "weight_months": [
         {
@@ -10511,7 +10512,7 @@
       "geocode_source": "gsi",
       "visit_count": 13,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 96,
       "weight_months": [
         {
@@ -10550,9 +10551,9 @@
       "lng": 140.144913,
       "color": "hsl(138, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 56,
+      "visit_count": 57,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 4814,
       "weight_months": [
         {
@@ -10604,7 +10605,7 @@
       "geocode_source": "gsi",
       "visit_count": 16,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 88,
       "weight_months": [
         {
@@ -10652,7 +10653,7 @@
       "geocode_source": "gsi",
       "visit_count": 9,
       "first_visit": "2026-06-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 143,
       "weight_months": [
         {
@@ -10693,7 +10694,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-06-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 181,
       "weight_months": [
         {
@@ -10734,7 +10735,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-06-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 75,
       "weight_months": [
         {
@@ -10775,7 +10776,7 @@
       "geocode_source": "gsi",
       "visit_count": 9,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 78,
       "weight_months": [
         {
@@ -10819,7 +10820,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-18",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房木4",
@@ -10840,7 +10841,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 339,
       "weight_months": [
         {
@@ -10875,7 +10876,7 @@
       "geocode_source": "gsi",
       "visit_count": 8,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 120,
       "weight_months": [
         {
@@ -10902,9 +10903,9 @@
       "lng": 140.15126,
       "color": "hsl(235, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 29,
+      "visit_count": 30,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1221,
       "weight_months": [
         {
@@ -10945,9 +10946,9 @@
       "lng": 140.461746,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 56,
+      "visit_count": 57,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3327,
       "weight_months": [
         {
@@ -10994,7 +10995,7 @@
       "geocode_source": "gsi",
       "visit_count": 19,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 91,
       "weight_months": [
         {
@@ -11035,7 +11036,7 @@
       "geocode_source": "gsi",
       "visit_count": 47,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 662,
       "weight_months": [
         {
@@ -11082,9 +11083,9 @@
       "lng": 140.396484,
       "color": "hsl(304, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 48,
+      "visit_count": 49,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1728,
       "weight_months": [
         {
@@ -11129,9 +11130,9 @@
       "lng": 140.269135,
       "color": "hsl(304, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 31,
+      "visit_count": 32,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 785,
       "weight_months": [
         {
@@ -11178,7 +11179,7 @@
       "geocode_source": "gsi",
       "visit_count": 27,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1442,
       "weight_months": [
         {
@@ -11220,9 +11221,9 @@
       "lng": 139.895737,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 28,
+      "visit_count": 29,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1036,
       "weight_months": [
         {
@@ -11269,7 +11270,7 @@
       "geocode_source": "gsi",
       "visit_count": 26,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 911,
       "weight_months": [
         {
@@ -11313,7 +11314,7 @@
       "geocode_source": "gsi",
       "visit_count": 10,
       "first_visit": "2026-06-19",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 153,
       "weight_months": [
         {
@@ -11356,7 +11357,7 @@
       "geocode_source": "gsi",
       "visit_count": 9,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 109,
       "weight_months": [
         {
@@ -11398,7 +11399,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-06-22",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 157,
       "weight_months": [
         {
@@ -11426,7 +11427,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 16,
       "weight_months": [
         {
@@ -11455,9 +11456,9 @@
       "lng": 140.850784,
       "color": "hsl(249, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 7,
+      "visit_count": 8,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 99,
       "weight_months": [
         {
@@ -11492,7 +11493,7 @@
       "geocode_source": "gsi",
       "visit_count": 34,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1773,
       "weight_months": [
         {
@@ -11543,7 +11544,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-06-19",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -11574,7 +11575,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-06-19",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1550,
       "weight_months": [
         {
@@ -11622,7 +11623,7 @@
       "geocode_source": "gsi",
       "visit_count": 25,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1978,
       "weight_months": [
         {
@@ -11670,7 +11671,7 @@
       "geocode_source": "gsi",
       "visit_count": 21,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 288,
       "weight_months": [
         {
@@ -11717,7 +11718,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3X",
@@ -11738,7 +11739,7 @@
       "geocode_source": "gsi",
       "visit_count": 31,
       "first_visit": "2026-06-18",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 681,
       "weight_months": [
         {
@@ -11783,9 +11784,9 @@
       "lng": 140.226517,
       "color": "hsl(41, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 11,
+      "visit_count": 12,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 70,
       "weight_months": [
         {
@@ -11822,7 +11823,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-06-18",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 40,
       "weight_months": [
         {
@@ -11850,7 +11851,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 176,
       "weight_months": [
         {
@@ -11881,7 +11882,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-06-18",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏5O",
@@ -11903,7 +11904,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 26,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1520,
       "weight_months": [
         {
@@ -11945,7 +11946,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 348,
       "weight_months": [
         {
@@ -11982,7 +11983,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-06-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Dチ",
@@ -12003,7 +12004,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-06-12",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3X",
@@ -12026,7 +12027,7 @@
       "geocode_source": "gsi",
       "visit_count": 10,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 481,
       "weight_months": [
         {
@@ -12069,7 +12070,7 @@
       "geocode_source": "gsi",
       "visit_count": 8,
       "first_visit": "2026-06-12",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 332,
       "weight_months": [
         {
@@ -12102,9 +12103,9 @@
       "lng": 140.153442,
       "color": "hsl(138, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 8,
+      "visit_count": 9,
       "first_visit": "2026-06-12",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 276,
       "weight_months": [
         {
@@ -12151,7 +12152,7 @@
       "geocode_source": "gsi",
       "visit_count": 20,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 327,
       "weight_months": [
         {
@@ -12188,7 +12189,7 @@
       "geocode_source": "gsi",
       "visit_count": 8,
       "first_visit": "2026-06-12",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 539,
       "weight_months": [
         {
@@ -12232,7 +12233,7 @@
       "geocode_source": "gsi",
       "visit_count": 8,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 266,
       "weight_months": [
         {
@@ -12267,7 +12268,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-06-11",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Aイ",
@@ -12286,9 +12287,9 @@
       "lng": 140.381073,
       "color": "hsl(180, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 11,
+      "visit_count": 12,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 102,
       "weight_months": [
         {
@@ -12329,7 +12330,7 @@
       "geocode_source": "gsi",
       "visit_count": 25,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 167,
       "weight_months": [
         {
@@ -12370,7 +12371,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 50,
       "weight_months": [
         {
@@ -12405,7 +12406,7 @@
       "geocode_source": "gsi",
       "visit_count": 22,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 787,
       "weight_months": [
         {
@@ -12455,7 +12456,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 28,
       "weight_months": [
         {
@@ -12486,7 +12487,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Bキ",
@@ -12509,7 +12510,7 @@
       "geocode_source": "gsi",
       "visit_count": 27,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1998,
       "weight_months": [
         {
@@ -12560,7 +12561,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 141,
       "weight_months": [
         {
@@ -12586,9 +12587,9 @@
       "lng": 139.855713,
       "color": "hsl(290, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 15,
+      "visit_count": 16,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 118,
       "weight_months": [
         {
@@ -12631,7 +12632,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 68,
       "weight_months": [
         {
@@ -12666,7 +12667,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2813,
       "weight_months": [
         {
@@ -12694,7 +12695,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房館1",
@@ -12715,7 +12716,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 307,
       "weight_months": [
         {
@@ -12744,7 +12745,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 18,
       "weight_months": [
         {
@@ -12779,7 +12780,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 51,
       "weight_months": [
         {
@@ -12808,7 +12809,7 @@
       "geocode_source": "gsi",
       "visit_count": 19,
       "first_visit": "2026-06-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 548,
       "weight_months": [
         {
@@ -12849,7 +12850,7 @@
       "geocode_source": "gsi",
       "visit_count": 7,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 381,
       "weight_months": [
         {
@@ -12884,7 +12885,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 334,
       "weight_months": [
         {
@@ -12919,7 +12920,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-06-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3V",
@@ -12940,7 +12941,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房君3",
@@ -12961,7 +12962,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 9,
       "weight_months": [
         {
@@ -12996,7 +12997,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1069,
       "weight_months": [
         {
@@ -13040,7 +13041,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房勝2",
@@ -13061,7 +13062,7 @@
       "geocode_source": "gsi",
       "visit_count": 12,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 88,
       "weight_months": [
         {
@@ -13096,7 +13097,7 @@
       "geocode_source": "gsi",
       "visit_count": 8,
       "first_visit": "2026-06-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 91,
       "weight_months": [
         {
@@ -13137,7 +13138,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 30,
       "weight_months": [
         {
@@ -13172,7 +13173,7 @@
       "geocode_source": "gsi",
       "visit_count": 21,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 535,
       "weight_months": [
         {
@@ -13220,7 +13221,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 3,
       "first_visit": "2026-06-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 413,
       "weight_months": [
         {
@@ -13249,7 +13250,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 14,
       "weight_months": [
         {
@@ -13278,9 +13279,9 @@
       "lng": 139.920883,
       "color": "hsl(27, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 5,
+      "visit_count": 6,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 178,
       "weight_months": [
         {
@@ -13315,7 +13316,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 11,
       "first_visit": "2026-06-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1159,
       "weight_months": [
         {
@@ -13362,7 +13363,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-07-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 259,
       "weight_months": [
         {
@@ -13406,7 +13407,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3V",
@@ -13427,7 +13428,7 @@
       "geocode_source": "gsi",
       "visit_count": 10,
       "first_visit": "2026-07-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 575,
       "weight_months": [
         {
@@ -13474,7 +13475,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房勝2",
@@ -13495,7 +13496,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 109,
       "weight_months": [
         {
@@ -13526,7 +13527,7 @@
       "geocode_source": "gsi_oaza_offset",
       "visit_count": 9,
       "first_visit": "2026-07-14",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1986,
       "weight_months": [
         {
@@ -13569,7 +13570,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-07-15",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 623,
       "weight_months": [
         {
@@ -13611,7 +13612,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Bキ",
@@ -13634,7 +13635,7 @@
       "geocode_source": "gsi",
       "visit_count": 11,
       "first_visit": "2026-07-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 161,
       "weight_months": [
         {
@@ -13681,7 +13682,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-22",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2,
       "weight_months": [
         {
@@ -13709,7 +13710,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-07-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3X",
@@ -13730,7 +13731,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-22",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 66,
       "weight_months": [
         {
@@ -13759,7 +13760,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-23",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 87,
       "weight_months": [
         {
@@ -13796,7 +13797,7 @@
       "geocode_source": "gsi",
       "visit_count": 6,
       "first_visit": "2026-07-23",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 155,
       "weight_months": [
         {
@@ -13831,7 +13832,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-23",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房勝2",
@@ -13852,7 +13853,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-07-27",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Dタ",
@@ -13871,9 +13872,9 @@
       "lng": 140.360718,
       "color": "hsl(39, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 7,
+      "visit_count": 8,
       "first_visit": "2026-05-25",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 144,
       "weight_months": [
         {
@@ -13909,7 +13910,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-28",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "柏3X",
@@ -13930,7 +13931,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-29",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Aア",
@@ -13951,7 +13952,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-07-29",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Aイ",
@@ -13972,7 +13973,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-07-30",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "房勝2",
@@ -13993,7 +13994,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-07-31",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 6,
       "weight_months": [
         {
@@ -14031,7 +14032,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-08-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Aイ",
@@ -14052,7 +14053,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-08-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 258,
       "weight_months": [
         {
@@ -14087,7 +14088,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-08-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 0,
       "weight_months": [],
       "master_course": "千Dチ",
@@ -14110,7 +14111,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-15",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 20,
       "weight_months": [
         {
@@ -14138,7 +14139,7 @@
       "geocode_source": "gsi",
       "visit_count": 15,
       "first_visit": "2026-09-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 953,
       "weight_months": [
         {
@@ -14185,7 +14186,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-15",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -14213,7 +14214,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 13,
       "weight_months": [
         {
@@ -14240,9 +14241,9 @@
       "lng": 139.977249,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 19,
+      "visit_count": 20,
       "first_visit": "2026-09-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3082,
       "weight_months": [
         {
@@ -14293,7 +14294,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-28",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 35,
       "weight_months": [
         {
@@ -14321,7 +14322,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-09-29",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 99,
       "weight_months": [
         {
@@ -14356,7 +14357,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-30",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 24,
       "weight_months": [
         {
@@ -14385,7 +14386,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-10-01",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -14413,7 +14414,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-10-06",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 134,
       "weight_months": [
         {
@@ -14448,7 +14449,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-10-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 79,
       "weight_months": [
         {
@@ -14483,7 +14484,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-10-07",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 135,
       "weight_months": [
         {
@@ -14530,7 +14531,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-10-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 331,
       "weight_months": [
         {
@@ -14565,7 +14566,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-10-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 104,
       "weight_months": [
         {
@@ -14594,7 +14595,7 @@
       "geocode_source": "gsi",
       "visit_count": 3,
       "first_visit": "2026-09-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 434,
       "weight_months": [
         {
@@ -14635,7 +14636,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-09-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 106,
       "weight_months": [
         {
@@ -14672,7 +14673,7 @@
       "geocode_source": "gsi",
       "visit_count": 4,
       "first_visit": "2026-09-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 611,
       "weight_months": [
         {
@@ -14713,7 +14714,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-08",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 198,
       "weight_months": [
         {
@@ -14742,7 +14743,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-09-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -14769,9 +14770,9 @@
       "lng": 140.094604,
       "color": "hsl(304, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 2,
+      "visit_count": 3,
       "first_visit": "2026-09-10",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2,
       "weight_months": [
         {
@@ -14791,7 +14792,9 @@
       "master_course": "房勝2",
       "map_course": "房勝2",
       "marker_shape": "circle",
-      "search_names": []
+      "search_names": [
+        "ヨドハン（ＣＨＥＸプラザ鴨川店"
+      ]
     },
     {
       "id": "site_335",
@@ -14806,7 +14809,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-10-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 44,
       "weight_months": [
         {
@@ -14833,9 +14836,9 @@
       "lng": 139.905548,
       "color": "hsl(0, 72%, 46%)",
       "geocode_source": "gsi",
-      "visit_count": 4,
+      "visit_count": 5,
       "first_visit": "2026-10-14",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2863,
       "weight_months": [
         {
@@ -14870,7 +14873,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-10-28",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 298,
       "weight_months": [
         {
@@ -14905,7 +14908,7 @@
       "geocode_source": "gsi",
       "visit_count": 5,
       "first_visit": "2026-10-21",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 167,
       "weight_months": [
         {
@@ -14946,7 +14949,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-11-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 3,
       "weight_months": [
         {
@@ -14975,7 +14978,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-05",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 109,
       "weight_months": [
         {
@@ -15004,7 +15007,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-06",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 14,
       "weight_months": [
         {
@@ -15033,7 +15036,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-06",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 10,
       "weight_months": [
         {
@@ -15062,7 +15065,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -15092,7 +15095,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-09",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -15121,7 +15124,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-13",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 176,
       "weight_months": [
         {
@@ -15151,7 +15154,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-13",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 335,
       "weight_months": [
         {
@@ -15180,7 +15183,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-11-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 110,
       "weight_months": [
         {
@@ -15209,7 +15212,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-16",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 16,
       "weight_months": [
         {
@@ -15238,7 +15241,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-17",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 124,
       "weight_months": [
         {
@@ -15267,7 +15270,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-20",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 281,
       "weight_months": [
         {
@@ -15296,7 +15299,7 @@
       "geocode_source": "gsi",
       "visit_count": 2,
       "first_visit": "2026-11-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 67,
       "weight_months": [
         {
@@ -15331,7 +15334,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-24",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 137,
       "weight_months": [
         {
@@ -15360,7 +15363,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-26",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 22,
       "weight_months": [
         {
@@ -15389,7 +15392,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-11-30",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -15418,7 +15421,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-12-02",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 150,
       "weight_months": [
         {
@@ -15447,7 +15450,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-12-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 1,
       "weight_months": [
         {
@@ -15477,7 +15480,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-12-03",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 2,
       "weight_months": [
         {
@@ -15506,7 +15509,7 @@
       "geocode_source": "gsi",
       "visit_count": 1,
       "first_visit": "2026-12-04",
-      "last_visit": "2026-12-07",
+      "last_visit": "2026-12-08",
       "weight_kg": 75,
       "weight_months": [
         {
@@ -15564,7 +15567,7 @@
     }
   ],
   "visit_period_start": "2026-05-25",
-  "visit_period_end": "2026-12-07",
+  "visit_period_end": "2026-12-08",
   "weight_period_start": "2026-09-01",
   "weight_period_end": "2026-12-07",
   "course_merges": {
