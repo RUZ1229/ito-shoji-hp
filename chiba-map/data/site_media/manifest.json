@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T07:23:02.674Z",
+  "updated": "2026-12-24T07:25:35.672Z",
   "items": [
     {
       "id": "site_190_1791265357408_y0bid0e",
@@ -250,6 +250,16 @@
       "label": "熊倉エクステリア",
       "name": "熊倉エクステリア.pdf",
       "addedAt": "2026-12-24T07:22:57.809Z",
+      "by": "地図ユーザー"
+    },
+    {
+      "id": "collab_0189_1798097135327_ykc84jw",
+      "siteId": "collab_0189",
+      "path": "data/site_media/files/collab_0189/collab_0189_1798097135327_ykc84jw.jpg",
+      "mime": "image/jpeg",
+      "label": "646214676795359879",
+      "name": "646214676795359879.jpg",
+      "addedAt": "2026-12-24T07:25:35.329Z",
       "by": "地図ユーザー"
     }
   ]
