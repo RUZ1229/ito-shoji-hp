@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:16:55",
+  "generated": "2026-12-24T16:23:01",
   "map_variant": "社内",
   "map_variant_label": "正本（8765）",
   "master_source": "AI化/コース別配車/現場マスタ.json",
@@ -3206,6 +3206,7 @@
       "marker_shape": "circle",
       "search_names": [
         "渡辺パイプ＊熊倉工業ＥＸ",
+        "熊倉工業エクステリア 野田倉庫",
         "熊倉エクステリア"
       ]
     },
