@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24T07:26:38.260Z",
+  "updated": "2026-12-24T07:27:02.899Z",
   "items": [
     {
       "id": "site_190_1791265357408_y0bid0e",
@@ -280,6 +280,16 @@
       "label": "646214678422749615",
       "name": "646214678422749615.jpg",
       "addedAt": "2026-12-24T07:26:35.036Z",
+      "by": "地図ユーザー"
+    },
+    {
+      "id": "collab_0189_1798097221406_nhgaijz",
+      "siteId": "collab_0189",
+      "path": "data/site_media/files/collab_0189/collab_0189_1798097221406_nhgaijz.jpg",
+      "mime": "image/jpeg",
+      "label": "646214678489858678",
+      "name": "646214678489858678.jpg",
+      "addedAt": "2026-12-24T07:27:01.409Z",
       "by": "地図ユーザー"
     }
   ]
